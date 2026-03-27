@@ -1,4 +1,5 @@
-imple_MBR_hi_message
+simple_MBR_hi_message
+
 This is a minimalist MBR Overwriter by Nenium (@NeniumGD_1).
 
 ⚠️ WARNING
